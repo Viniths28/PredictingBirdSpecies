@@ -1,0 +1,5 @@
+data/
+models/*.keras
+models/*.h5
+models/label_map.json  # optional if you only want to share scripts
+.venv/

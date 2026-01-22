@@ -1,0 +1,1058 @@
+{
+  "abethr1": {
+    "scientific_name": "Turdus tephronotus",
+    "common_name": "African Bare-eyed Thrush"
+  },
+  "abhori1": {
+    "scientific_name": "Oriolus larvatus",
+    "common_name": "African Black-headed Oriole"
+  },
+  "abythr1": {
+    "scientific_name": "Turdus abyssinicus",
+    "common_name": "Abyssinian Thrush"
+  },
+  "afbfly1": {
+    "scientific_name": "Elminia longicauda",
+    "common_name": "African Blue Flycatcher"
+  },
+  "afdfly1": {
+    "scientific_name": "Muscicapa adusta",
+    "common_name": "African Dusky Flycatcher"
+  },
+  "afecuc1": {
+    "scientific_name": "Chrysococcyx cupreus",
+    "common_name": "African Emerald Cuckoo"
+  },
+  "affeag1": {
+    "scientific_name": "Haliaeetus vocifer",
+    "common_name": "African Fish-Eagle"
+  },
+  "afgfly1": {
+    "scientific_name": "Bradornis microrhynchus",
+    "common_name": "African Gray Flycatcher"
+  },
+  "afghor1": {
+    "scientific_name": "Lophoceros nasutus",
+    "common_name": "African Gray Hornbill"
+  },
+  "afmdov1": {
+    "scientific_name": "Streptopelia decipiens",
+    "common_name": "Mourning Collared-Dove"
+  },
+  "afpfly1": {
+    "scientific_name": "Terpsiphone viridis",
+    "common_name": "African Paradise-Flycatcher"
+  },
+  "afpkin1": {
+    "scientific_name": "Ispidina picta",
+    "common_name": "African Pygmy Kingfisher"
+  },
+  "afpwag1": {
+    "scientific_name": "Motacilla aguimp",
+    "common_name": "African Pied Wagtail"
+  },
+  "afrgos1": {
+    "scientific_name": "Accipiter tachiro",
+    "common_name": "African Goshawk"
+  },
+  "afrgrp1": {
+    "scientific_name": "Treron calvus",
+    "common_name": "African Green-Pigeon"
+  },
+  "afrjac1": {
+    "scientific_name": "Actophilornis africanus",
+    "common_name": "African Jacana"
+  },
+  "afrthr1": {
+    "scientific_name": "Turdus pelios",
+    "common_name": "African Thrush"
+  },
+  "amesun2": {
+    "scientific_name": "Chalcomitra amethystina",
+    "common_name": "Amethyst Sunbird"
+  },
+  "augbuz1": {
+    "scientific_name": "Buteo augur",
+    "common_name": "Augur Buzzard"
+  },
+  "bagwea1": {
+    "scientific_name": "Ploceus baglafecht",
+    "common_name": "Baglafecht Weaver"
+  },
+  "barswa": {
+    "scientific_name": "Hirundo rustica",
+    "common_name": "Barn Swallow"
+  },
+  "bawhor2": {
+    "scientific_name": "Bycanistes subcylindricus",
+    "common_name": "Black-and-white-casqued Hornbill"
+  },
+  "bawman1": {
+    "scientific_name": "Spermestes bicolor",
+    "common_name": "Black-and-white Mannikin"
+  },
+  "bcbeat1": {
+    "scientific_name": "Merops persicus",
+    "common_name": "Blue-cheeked Bee-eater"
+  },
+  "beasun2": {
+    "scientific_name": "Cinnyris pulchellus",
+    "common_name": "Beautiful Sunbird"
+  },
+  "bkctch1": {
+    "scientific_name": "Tchagra senegalus",
+    "common_name": "Black-crowned Tchagra"
+  },
+  "bkfruw1": {
+    "scientific_name": "Bathmocercus rufus",
+    "common_name": "Black-faced Rufous-Warbler"
+  },
+  "blacra1": {
+    "scientific_name": "Zapornia flavirostra",
+    "common_name": "Black Crake"
+  },
+  "blacuc1": {
+    "scientific_name": "Cuculus clamosus",
+    "common_name": "Black Cuckoo"
+  },
+  "blakit1": {
+    "scientific_name": "Milvus migrans",
+    "common_name": "Black Kite"
+  },
+  "blaplo1": {
+    "scientific_name": "Vanellus armatus",
+    "common_name": "Blacksmith Lapwing"
+  },
+  "blbpuf2": {
+    "scientific_name": "Dryoscopus cubla",
+    "common_name": "Black-backed Puffback"
+  },
+  "blcapa2": {
+    "scientific_name": "Oreolais pulcher",
+    "common_name": "Black-collared Apalis"
+  },
+  "blfbus1": {
+    "scientific_name": "Telophorus nigrifrons",
+    "common_name": "Black-fronted Bushshrike"
+  },
+  "blhgon1": {
+    "scientific_name": "Laniarius erythrogaster",
+    "common_name": "Black-headed Gonolek"
+  },
+  "blhher1": {
+    "scientific_name": "Ardea melanocephala",
+    "common_name": "Black-headed Heron"
+  },
+  "blksaw1": {
+    "scientific_name": "Psalidoprocne pristoptera",
+    "common_name": "Black Sawwing"
+  },
+  "blnmou1": {
+    "scientific_name": "Urocolius macrourus",
+    "common_name": "Blue-naped Mousebird"
+  },
+  "blnwea1": {
+    "scientific_name": "Ploceus nigricollis",
+    "common_name": "Black-necked Weaver"
+  },
+  "bltapa1": {
+    "scientific_name": "Apalis jacksoni",
+    "common_name": "Black-throated Apalis"
+  },
+  "bltbar1": {
+    "scientific_name": "Tricholaema melanocephala",
+    "common_name": "Black-throated Barbet"
+  },
+  "bltori1": {
+    "scientific_name": "Oriolus percivali",
+    "common_name": "Black-tailed Oriole"
+  },
+  "blwlap1": {
+    "scientific_name": "Vanellus melanopterus",
+    "common_name": "Black-winged Lapwing"
+  },
+  "brcale1": {
+    "scientific_name": "Chamaetylas poliocephala",
+    "common_name": "Brown-chested Alethe"
+  },
+  "brcsta1": {
+    "scientific_name": "Onychognathus salvadorii",
+    "common_name": "Bristle-crowned Starling"
+  },
+  "brctch1": {
+    "scientific_name": "Tchagra australis",
+    "common_name": "Brown-crowned Tchagra"
+  },
+  "brcwea1": {
+    "scientific_name": "Ploceus insignis",
+    "common_name": "Brown-capped Weaver"
+  },
+  "brican1": {
+    "scientific_name": "Crithagra sulphurata",
+    "common_name": "Brimstone Canary"
+  },
+  "brobab1": {
+    "scientific_name": "Turdoides plebejus",
+    "common_name": "Brown Babbler"
+  },
+  "broman1": {
+    "scientific_name": "Spermestes cucullata",
+    "common_name": "Bronze Mannikin"
+  },
+  "brosun1": {
+    "scientific_name": "Nectarinia kilimensis",
+    "common_name": "Bronze Sunbird"
+  },
+  "brrwhe3": {
+    "scientific_name": "Zosterops kikuyuensis",
+    "common_name": "Kikuyu White-eye"
+  },
+  "brtcha1": {
+    "scientific_name": "Oenanthe scotocerca",
+    "common_name": "Brown-tailed Chat"
+  },
+  "brubru1": {
+    "scientific_name": "Nilaus afer",
+    "common_name": "Brubru"
+  },
+  "brwwar1": {
+    "scientific_name": "Phylloscopus umbrovirens",
+    "common_name": "Brown Woodland-Warbler"
+  },
+  "bswdov1": {
+    "scientific_name": "Turtur afer",
+    "common_name": "Blue-spotted Wood-Dove"
+  },
+  "btweye2": {
+    "scientific_name": "Platysteira cyanea",
+    "common_name": "Brown-throated Wattle-eye"
+  },
+  "bubwar2": {
+    "scientific_name": "Phyllolais pulchella",
+    "common_name": "Buff-bellied Warbler"
+  },
+  "butapa1": {
+    "scientific_name": "Apalis rufogularis",
+    "common_name": "Buff-throated Apalis"
+  },
+  "cabgre1": {
+    "scientific_name": "Phyllastrephus cabanisi",
+    "common_name": "Cabanis's Greenbul"
+  },
+  "carcha1": {
+    "scientific_name": "Cossypha caffra",
+    "common_name": "Cape Robin-Chat"
+  },
+  "carwoo1": {
+    "scientific_name": "Chloropicus fuscescens",
+    "common_name": "Cardinal Woodpecker"
+  },
+  "categr": {
+    "scientific_name": "Bubulcus ibis",
+    "common_name": "Cattle Egret"
+  },
+  "ccbeat1": {
+    "scientific_name": "Merops oreobates",
+    "common_name": "Cinnamon-chested Bee-eater"
+  },
+  "chespa1": {
+    "scientific_name": "Passer eminibey",
+    "common_name": "Chestnut Sparrow"
+  },
+  "chewea1": {
+    "scientific_name": "Ploceus rubiginosus",
+    "common_name": "Chestnut Weaver"
+  },
+  "chibat1": {
+    "scientific_name": "Batis molitor",
+    "common_name": "Chinspot Batis"
+  },
+  "chtapa3": {
+    "scientific_name": "Apalis porphyrolaema",
+    "common_name": "Chestnut-throated Apalis"
+  },
+  "chucis1": {
+    "scientific_name": "Cisticola chubbi",
+    "common_name": "Chubb's Cisticola"
+  },
+  "cibwar1": {
+    "scientific_name": "Bradypterus cinnamomeus",
+    "common_name": "Cinnamon Bracken-Warbler"
+  },
+  "cohmar1": {
+    "scientific_name": "Delichon urbicum",
+    "common_name": "Common House-Martin"
+  },
+  "colsun2": {
+    "scientific_name": "Hedydipna collaris",
+    "common_name": "Collared Sunbird"
+  },
+  "combul2": {
+    "scientific_name": "Pycnonotus barbatus",
+    "common_name": "Common Bulbul"
+  },
+  "combuz1": {
+    "scientific_name": "Buteo buteo",
+    "common_name": "Common Buzzard"
+  },
+  "comsan": {
+    "scientific_name": "Actitis hypoleucos",
+    "common_name": "Common Sandpiper"
+  },
+  "crefra2": {
+    "scientific_name": "Ortygornis sephaena",
+    "common_name": "Crested Francolin"
+  },
+  "crheag1": {
+    "scientific_name": "Stephanoaetus coronatus",
+    "common_name": "Crowned Eagle"
+  },
+  "crohor1": {
+    "scientific_name": "Lophoceros alboterminatus",
+    "common_name": "Crowned Hornbill"
+  },
+  "darbar1": {
+    "scientific_name": "Trachyphonus darnaudii",
+    "common_name": "D'Arnaud's Barbet"
+  },
+  "darter3": {
+    "scientific_name": "Anhinga rufa",
+    "common_name": "African Darter"
+  },
+  "didcuc1": {
+    "scientific_name": "Chrysococcyx caprius",
+    "common_name": "Dideric Cuckoo"
+  },
+  "dotbar1": {
+    "scientific_name": "Lybius bidentatus",
+    "common_name": "Double-toothed Barbet"
+  },
+  "dutdov1": {
+    "scientific_name": "Streptopelia lugens",
+    "common_name": "Dusky Turtle-Dove"
+  },
+  "easmog1": {
+    "scientific_name": "Arizelocichla nigriceps",
+    "common_name": "Eastern Mountain Greenbul"
+  },
+  "eaywag1": {
+    "scientific_name": "Motacilla flava",
+    "common_name": "Western Yellow Wagtail"
+  },
+  "edcsun3": {
+    "scientific_name": "Cinnyris mediocris",
+    "common_name": "Eastern Double-collared Sunbird"
+  },
+  "egygoo": {
+    "scientific_name": "Alopochen aegyptiaca",
+    "common_name": "Egyptian Goose"
+  },
+  "equaka1": {
+    "scientific_name": "Sheppardia aequatorialis",
+    "common_name": "Equatorial Akalat"
+  },
+  "eswdov1": {
+    "scientific_name": "Turtur chalcospilos",
+    "common_name": "Emerald-spotted Wood-Dove"
+  },
+  "eubeat1": {
+    "scientific_name": "Merops apiaster",
+    "common_name": "European Bee-eater"
+  },
+  "fatrav1": {
+    "scientific_name": "Corvus rhipidurus",
+    "common_name": "Fan-tailed Raven"
+  },
+  "fatwid1": {
+    "scientific_name": "Euplectes axillaris",
+    "common_name": "Fan-tailed Widowbird"
+  },
+  "fislov1": {
+    "scientific_name": "Agapornis fischeri",
+    "common_name": "Fischer's Lovebird"
+  },
+  "fotdro5": {
+    "scientific_name": "Dicrurus adsimilis",
+    "common_name": "Fork-tailed Drongo"
+  },
+  "gabgos2": {
+    "scientific_name": "Micronisus gabar",
+    "common_name": "Gabar Goshawk"
+  },
+  "gargan": {
+    "scientific_name": "Spatula querquedula",
+    "common_name": "Garganey"
+  },
+  "gbesta1": {
+    "scientific_name": "Lamprotornis chalybaeus",
+    "common_name": "Greater Blue-eared Starling"
+  },
+  "gnbcam2": {
+    "scientific_name": "Camaroptera brevicaudata",
+    "common_name": "Gray-backed Camaroptera"
+  },
+  "gnhsun1": {
+    "scientific_name": "Cyanomitra verticalis",
+    "common_name": "Green-headed Sunbird"
+  },
+  "gobbun1": {
+    "scientific_name": "Emberiza flaviventris",
+    "common_name": "Golden-breasted Bunting"
+  },
+  "gobsta5": {
+    "scientific_name": "Lamprotornis regius",
+    "common_name": "Golden-breasted Starling"
+  },
+  "gobwea1": {
+    "scientific_name": "Ploceus jacksoni",
+    "common_name": "Golden-backed Weaver"
+  },
+  "golher1": {
+    "scientific_name": "Ardea goliath",
+    "common_name": "Goliath Heron"
+  },
+  "grbcam1": {
+    "scientific_name": "Camaroptera brachyura",
+    "common_name": "Green-backed Camaroptera"
+  },
+  "grccra1": {
+    "scientific_name": "Balearica regulorum",
+    "common_name": "Gray Crowned-Crane"
+  },
+  "grecor": {
+    "scientific_name": "Phalacrocorax carbo",
+    "common_name": "Great Cormorant"
+  },
+  "greegr": {
+    "scientific_name": "Ardea alba",
+    "common_name": "Great Egret"
+  },
+  "grewoo2": {
+    "scientific_name": "Phoeniculus purpureus",
+    "common_name": "Green Woodhoopoe"
+  },
+  "grwpyt1": {
+    "scientific_name": "Pytilia melba",
+    "common_name": "Green-winged Pytilia"
+  },
+  "gryapa1": {
+    "scientific_name": "Apalis cinerea",
+    "common_name": "Gray Apalis"
+  },
+  "grywrw1": {
+    "scientific_name": "Calamonastes simplex",
+    "common_name": "Gray Wren-Warbler"
+  },
+  "gybfis1": {
+    "scientific_name": "Lanius excubitoroides",
+    "common_name": "Gray-backed Fiscal"
+  },
+  "gycwar3": {
+    "scientific_name": "Eminia lepida",
+    "common_name": "Gray-capped Warbler"
+  },
+  "gyhbus1": {
+    "scientific_name": "Malaconotus blanchoti",
+    "common_name": "Gray-headed Bushshrike"
+  },
+  "gyhkin1": {
+    "scientific_name": "Halcyon leucocephala",
+    "common_name": "Gray-headed Kingfisher"
+  },
+  "gyhneg1": {
+    "scientific_name": "Nigrita canicapillus",
+    "common_name": "Gray-headed Nigrita"
+  },
+  "gyhspa1": {
+    "scientific_name": "Passer griseus",
+    "common_name": "Northern Gray-headed Sparrow"
+  },
+  "gytbar1": {
+    "scientific_name": "Gymnobucco bonapartei",
+    "common_name": "Gray-throated Barbet"
+  },
+  "hadibi1": {
+    "scientific_name": "Bostrychia hagedash",
+    "common_name": "Hadada Ibis"
+  },
+  "hamerk1": {
+    "scientific_name": "Scopus umbretta",
+    "common_name": "Hamerkop"
+  },
+  "hartur1": {
+    "scientific_name": "Tauraco hartlaubi",
+    "common_name": "Hartlaub's Turaco"
+  },
+  "helgui": {
+    "scientific_name": "Numida meleagris",
+    "common_name": "Helmeted Guineafowl"
+  },
+  "hipbab1": {
+    "scientific_name": "Turdoides hindei",
+    "common_name": "Hinde's Pied-Babbler"
+  },
+  "hoopoe": {
+    "scientific_name": "Upupa epops",
+    "common_name": "Eurasian Hoopoe"
+  },
+  "huncis1": {
+    "scientific_name": "Cisticola hunteri",
+    "common_name": "Hunter's Cisticola"
+  },
+  "hunsun2": {
+    "scientific_name": "Chalcomitra hunteri",
+    "common_name": "Hunter's Sunbird"
+  },
+  "joygre1": {
+    "scientific_name": "Chlorocichla laetissima",
+    "common_name": "Joyful Greenbul"
+  },
+  "kerspa2": {
+    "scientific_name": "Passer rufocinctus",
+    "common_name": "Kenya Rufous Sparrow"
+  },
+  "klacuc1": {
+    "scientific_name": "Chrysococcyx klaas",
+    "common_name": "Klaas's Cuckoo"
+  },
+  "kvbsun1": {
+    "scientific_name": "Anthreptes orientalis",
+    "common_name": "Eastern Violet-backed Sunbird"
+  },
+  "laudov1": {
+    "scientific_name": "Streptopelia senegalensis",
+    "common_name": "Laughing Dove"
+  },
+  "lawgol": {
+    "scientific_name": "Spinus lawrencei",
+    "common_name": "Lawrence's Goldfinch"
+  },
+  "lesmaw1": {
+    "scientific_name": "Ploceus intermedius",
+    "common_name": "Lesser Masked-Weaver"
+  },
+  "lessts1": {
+    "scientific_name": "Cecropis abyssinica",
+    "common_name": "Lesser Striped Swallow"
+  },
+  "libeat1": {
+    "scientific_name": "Merops pusillus",
+    "common_name": "Little Bee-eater"
+  },
+  "litegr": {
+    "scientific_name": "Egretta garzetta",
+    "common_name": "Little Egret"
+  },
+  "litswi1": {
+    "scientific_name": "Apus affinis",
+    "common_name": "Little Swift"
+  },
+  "litwea1": {
+    "scientific_name": "Ploceus luteolus",
+    "common_name": "Little Weaver"
+  },
+  "loceag1": {
+    "scientific_name": "Lophaetus occipitalis",
+    "common_name": "Long-crested Eagle"
+  },
+  "lotcor1": {
+    "scientific_name": "Microcarbo africanus",
+    "common_name": "Long-tailed Cormorant"
+  },
+  "lotlap1": {
+    "scientific_name": "Vanellus crassirostris",
+    "common_name": "Long-toed Lapwing"
+  },
+  "luebus1": {
+    "scientific_name": "Laniarius luehderi",
+    "common_name": "Lühder's Bushshrike"
+  },
+  "mabeat1": {
+    "scientific_name": "Merops superciliosus",
+    "common_name": "Madagascar Bee-eater"
+  },
+  "macshr1": {
+    "scientific_name": "Lanius mackinnoni",
+    "common_name": "Mackinnon's Shrike"
+  },
+  "malkin1": {
+    "scientific_name": "Corythornis cristatus",
+    "common_name": "Malachite Kingfisher"
+  },
+  "marsto1": {
+    "scientific_name": "Leptoptilos crumenifer",
+    "common_name": "Marabou Stork"
+  },
+  "marsun2": {
+    "scientific_name": "Cinnyris mariquensis",
+    "common_name": "Mariqua Sunbird"
+  },
+  "mcptit1": {
+    "scientific_name": "Anthoscopus musculus",
+    "common_name": "Mouse-colored Penduline-Tit"
+  },
+  "meypar1": {
+    "scientific_name": "Poicephalus meyeri",
+    "common_name": "Meyer's Parrot"
+  },
+  "moccha1": {
+    "scientific_name": "Thamnolaea cinnamomeiventris",
+    "common_name": "Mocking Cliff-Chat"
+  },
+  "mouwag1": {
+    "scientific_name": "Motacilla clara",
+    "common_name": "Mountain Wagtail"
+  },
+  "ndcsun2": {
+    "scientific_name": "Cinnyris reichenowi",
+    "common_name": "Northern Double-collared Sunbird"
+  },
+  "nobfly1": {
+    "scientific_name": "Melaenornis edolioides",
+    "common_name": "Northern Black-Flycatcher"
+  },
+  "norbro1": {
+    "scientific_name": "Phyllastrephus strepitans",
+    "common_name": "Northern Brownbul"
+  },
+  "norcro1": {
+    "scientific_name": "Sylvietta brachyura",
+    "common_name": "Northern Crombec"
+  },
+  "norfis1": {
+    "scientific_name": "Lanius humeralis",
+    "common_name": "Northern Fiscal"
+  },
+  "norpuf1": {
+    "scientific_name": "Dryoscopus gambensis",
+    "common_name": "Northern Puffback"
+  },
+  "nubwoo1": {
+    "scientific_name": "Campethera nubica",
+    "common_name": "Nubian Woodpecker"
+  },
+  "pabspa1": {
+    "scientific_name": "Passer gongonensis",
+    "common_name": "Parrot-billed Sparrow"
+  },
+  "palfly2": {
+    "scientific_name": "Agricola pallidus",
+    "common_name": "Pale Flycatcher"
+  },
+  "palpri1": {
+    "scientific_name": "Prinia somalica",
+    "common_name": "Pale Prinia"
+  },
+  "piecro1": {
+    "scientific_name": "Corvus albus",
+    "common_name": "Pied Crow"
+  },
+  "piekin1": {
+    "scientific_name": "Ceryle rudis",
+    "common_name": "Pied Kingfisher"
+  },
+  "pitwhy": {
+    "scientific_name": "Vidua macroura",
+    "common_name": "Pin-tailed Whydah"
+  },
+  "purgre2": {
+    "scientific_name": "Granatina ianthinogaster",
+    "common_name": "Purple Grenadier"
+  },
+  "pygbat1": {
+    "scientific_name": "Batis perkeo",
+    "common_name": "Pygmy Batis"
+  },
+  "quailf1": {
+    "scientific_name": "Ortygospiza atricollis",
+    "common_name": "Quailfinch"
+  },
+  "ratcis1": {
+    "scientific_name": "Cisticola chiniana",
+    "common_name": "Rattling Cisticola"
+  },
+  "raybar1": {
+    "scientific_name": "Trachyphonus erythrocephalus",
+    "common_name": "Red-and-yellow Barbet"
+  },
+  "rbsrob1": {
+    "scientific_name": "Cercotrichas leucophrys",
+    "common_name": "Red-backed Scrub-Robin"
+  },
+  "rebfir2": {
+    "scientific_name": "Lagonosticta senegala",
+    "common_name": "Red-billed Firefinch"
+  },
+  "rebhor1": {
+    "scientific_name": "Tockus erythrorhynchus",
+    "common_name": "Northern Red-billed Hornbill"
+  },
+  "reboxp1": {
+    "scientific_name": "Buphagus erythrorynchus",
+    "common_name": "Red-billed Oxpecker"
+  },
+  "reccor": {
+    "scientific_name": "Uraeginthus bengalus",
+    "common_name": "Red-cheeked Cordonbleu"
+  },
+  "reccuc1": {
+    "scientific_name": "Cuculus solitarius",
+    "common_name": "Red-chested Cuckoo"
+  },
+  "reedov1": {
+    "scientific_name": "Streptopelia semitorquata",
+    "common_name": "Red-eyed Dove"
+  },
+  "refbar2": {
+    "scientific_name": "Tricholaema diademata",
+    "common_name": "Red-fronted Barbet"
+  },
+  "refcro1": {
+    "scientific_name": "Sylvietta whytii",
+    "common_name": "Red-faced Crombec"
+  },
+  "reftin1": {
+    "scientific_name": "Pogoniulus pusillus",
+    "common_name": "Red-fronted Tinkerbird"
+  },
+  "refwar2": {
+    "scientific_name": "Prinia rufifrons",
+    "common_name": "Red-fronted Prinia"
+  },
+  "rehblu1": {
+    "scientific_name": "Spermophaga ruficapilla",
+    "common_name": "Red-headed Bluebill"
+  },
+  "rehwea1": {
+    "scientific_name": "Anaplectes rubriceps",
+    "common_name": "Red-headed Weaver"
+  },
+  "reisee2": {
+    "scientific_name": "Crithagra reichenowi",
+    "common_name": "Reichenow's Seedeater"
+  },
+  "rerswa1": {
+    "scientific_name": "Cecropis daurica",
+    "common_name": "Red-rumped Swallow"
+  },
+  "rewsta1": {
+    "scientific_name": "Onychognathus morio",
+    "common_name": "Red-winged Starling"
+  },
+  "rindov": {
+    "scientific_name": "Streptopelia capicola",
+    "common_name": "Ring-necked Dove"
+  },
+  "rocmar2": {
+    "scientific_name": "Ptyonoprogne fuligula",
+    "common_name": "Rock Martin"
+  },
+  "rostur1": {
+    "scientific_name": "Musophaga rossae",
+    "common_name": "Ross's Turaco"
+  },
+  "ruegls1": {
+    "scientific_name": "Lamprotornis purpuroptera",
+    "common_name": "Rüppell's Starling"
+  },
+  "rufcha2": {
+    "scientific_name": "Argya rubiginosa",
+    "common_name": "Rufous Chatterer"
+  },
+  "sacibi2": {
+    "scientific_name": "Threskiornis aethiopicus",
+    "common_name": "African Sacred Ibis"
+  },
+  "sccsun2": {
+    "scientific_name": "Chalcomitra senegalensis",
+    "common_name": "Scarlet-chested Sunbird"
+  },
+  "scrcha1": {
+    "scientific_name": "Cossypha niveicapilla",
+    "common_name": "Snowy-crowned Robin-Chat"
+  },
+  "scthon1": {
+    "scientific_name": "Indicator variegatus",
+    "common_name": "Scaly-throated Honeyguide"
+  },
+  "shesta1": {
+    "scientific_name": "Lamprotornis shelleyi",
+    "common_name": "Shelley's Starling"
+  },
+  "sichor1": {
+    "scientific_name": "Bycanistes brevis",
+    "common_name": "Silvery-cheeked Hornbill"
+  },
+  "sincis1": {
+    "scientific_name": "Cisticola cantans",
+    "common_name": "Singing Cisticola"
+  },
+  "slbgre1": {
+    "scientific_name": "Stelgidillas gracilirostris",
+    "common_name": "Slender-billed Greenbul"
+  },
+  "slcbou1": {
+    "scientific_name": "Laniarius funebris",
+    "common_name": "Slate-colored Boubou"
+  },
+  "sltnig1": {
+    "scientific_name": "Caprimulgus clarus",
+    "common_name": "Slender-tailed Nightjar"
+  },
+  "sobfly1": {
+    "scientific_name": "Melaenornis pammelaina",
+    "common_name": "Southern Black-Flycatcher"
+  },
+  "somgre1": {
+    "scientific_name": "Andropadus importunus",
+    "common_name": "Sombre Greenbul"
+  },
+  "somtit4": {
+    "scientific_name": "Melaniparus thruppi",
+    "common_name": "Somali Tit"
+  },
+  "soucit1": {
+    "scientific_name": "Crithagra hyposticta",
+    "common_name": "Southern Citril"
+  },
+  "soufis1": {
+    "scientific_name": "Lanius collaris",
+    "common_name": "Southern Fiscal"
+  },
+  "spemou2": {
+    "scientific_name": "Colius striatus",
+    "common_name": "Speckled Mousebird"
+  },
+  "spepig1": {
+    "scientific_name": "Columba guinea",
+    "common_name": "Speckled Pigeon"
+  },
+  "spewea1": {
+    "scientific_name": "Ploceus ocularis",
+    "common_name": "Spectacled Weaver"
+  },
+  "spfbar1": {
+    "scientific_name": "Tricholaema lacrymosa",
+    "common_name": "Spot-flanked Barbet"
+  },
+  "spfwea1": {
+    "scientific_name": "Sporopipes frontalis",
+    "common_name": "Speckle-fronted Weaver"
+  },
+  "spmthr1": {
+    "scientific_name": "Cichladusa guttata",
+    "common_name": "Spotted Morning-Thrush"
+  },
+  "spwlap1": {
+    "scientific_name": "Vanellus spinosus",
+    "common_name": "Spur-winged Lapwing"
+  },
+  "squher1": {
+    "scientific_name": "Ardeola ralloides",
+    "common_name": "Squacco Heron"
+  },
+  "strher": {
+    "scientific_name": "Butorides striata",
+    "common_name": "Striated Heron"
+  },
+  "strsee1": {
+    "scientific_name": "Crithagra striolata",
+    "common_name": "Streaky Seedeater"
+  },
+  "stusta1": {
+    "scientific_name": "Poeoptera stuhlmanni",
+    "common_name": "Stuhlmann's Starling"
+  },
+  "subbus1": {
+    "scientific_name": "Telophorus sulfureopectus",
+    "common_name": "Sulphur-breasted Bushshrike"
+  },
+  "supsta1": {
+    "scientific_name": "Lamprotornis superbus",
+    "common_name": "Superb Starling"
+  },
+  "tacsun1": {
+    "scientific_name": "Nectarinia tacazze",
+    "common_name": "Tacazze Sunbird"
+  },
+  "tafpri1": {
+    "scientific_name": "Prinia subflava",
+    "common_name": "Tawny-flanked Prinia"
+  },
+  "tamdov1": {
+    "scientific_name": "Turtur tympanistria",
+    "common_name": "Tambourine Dove"
+  },
+  "thrnig1": {
+    "scientific_name": "Luscinia luscinia",
+    "common_name": "Thrush Nightingale"
+  },
+  "trobou1": {
+    "scientific_name": "Laniarius major",
+    "common_name": "Tropical Boubou"
+  },
+  "varsun2": {
+    "scientific_name": "Cinnyris venustus",
+    "common_name": "Variable Sunbird"
+  },
+  "vibsta2": {
+    "scientific_name": "Cinnyricinclus leucogaster",
+    "common_name": "Violet-backed Starling"
+  },
+  "vilwea1": {
+    "scientific_name": "Ploceus cucullatus",
+    "common_name": "Village Weaver"
+  },
+  "vimwea1": {
+    "scientific_name": "Ploceus vitellinus",
+    "common_name": "Vitelline Masked-Weaver"
+  },
+  "walsta1": {
+    "scientific_name": "Onychognathus walleri",
+    "common_name": "Waller's Starling"
+  },
+  "wbgbir1": {
+    "scientific_name": "Corythaixoides leucogaster",
+    "common_name": "White-bellied Go-away-bird"
+  },
+  "wbrcha2": {
+    "scientific_name": "Cossypha heuglini",
+    "common_name": "White-browed Robin-Chat"
+  },
+  "wbswea1": {
+    "scientific_name": "Plocepasser mahali",
+    "common_name": "White-browed Sparrow-Weaver"
+  },
+  "wfbeat1": {
+    "scientific_name": "Merops bullockoides",
+    "common_name": "White-fronted Bee-eater"
+  },
+  "whbcan1": {
+    "scientific_name": "Crithagra dorsostriata",
+    "common_name": "White-bellied Canary"
+  },
+  "whbcou1": {
+    "scientific_name": "Centropus superciliosus",
+    "common_name": "White-browed Coucal"
+  },
+  "whbcro2": {
+    "scientific_name": "Sylvietta leucophrys",
+    "common_name": "White-browed Crombec"
+  },
+  "whbtit5": {
+    "scientific_name": "Melaniparus albiventris",
+    "common_name": "White-bellied Tit"
+  },
+  "whbwea1": {
+    "scientific_name": "Dinemellia dinemelli",
+    "common_name": "White-headed Buffalo-Weaver"
+  },
+  "whbwhe3": {
+    "scientific_name": "Zosterops flavilateralis",
+    "common_name": "Pale White-eye"
+  },
+  "whcpri2": {
+    "scientific_name": "Schistolais leucopogon",
+    "common_name": "White-chinned Prinia"
+  },
+  "whctur2": {
+    "scientific_name": "Tauraco leucolophus",
+    "common_name": "White-crested Turaco"
+  },
+  "wheslf1": {
+    "scientific_name": "Melaenornis fischeri",
+    "common_name": "White-eyed Slaty-Flycatcher"
+  },
+  "whhsaw1": {
+    "scientific_name": "Psalidoprocne albiceps",
+    "common_name": "White-headed Sawwing"
+  },
+  "whihel1": {
+    "scientific_name": "Prionops plumatus",
+    "common_name": "White Helmetshrike"
+  },
+  "whrshr1": {
+    "scientific_name": "Eurocephalus ruppelli",
+    "common_name": "White-rumped Shrike"
+  },
+  "witswa1": {
+    "scientific_name": "Hirundo smithii",
+    "common_name": "Wire-tailed Swallow"
+  },
+  "wlwwar": {
+    "scientific_name": "Phylloscopus trochilus",
+    "common_name": "Willow Warbler"
+  },
+  "wookin1": {
+    "scientific_name": "Halcyon senegalensis",
+    "common_name": "Woodland Kingfisher"
+  },
+  "woosan": {
+    "scientific_name": "Tringa glareola",
+    "common_name": "Wood Sandpiper"
+  },
+  "wtbeat1": {
+    "scientific_name": "Merops albicollis",
+    "common_name": "White-throated Bee-eater"
+  },
+  "yebapa1": {
+    "scientific_name": "Apalis flavida",
+    "common_name": "Yellow-breasted Apalis"
+  },
+  "yebbar1": {
+    "scientific_name": "Trachyphonus purpuratus",
+    "common_name": "Yellow-billed Barbet"
+  },
+  "yebduc1": {
+    "scientific_name": "Anas undulata",
+    "common_name": "Yellow-billed Duck"
+  },
+  "yebere1": {
+    "scientific_name": "Eremomela icteropygialis",
+    "common_name": "Yellow-bellied Eremomela"
+  },
+  "yebgre1": {
+    "scientific_name": "Chlorocichla flaviventris",
+    "common_name": "Yellow-bellied Greenbul"
+  },
+  "yebsto1": {
+    "scientific_name": "Mycteria ibis",
+    "common_name": "Yellow-billed Stork"
+  },
+  "yeccan1": {
+    "scientific_name": "Serinus flavivertex",
+    "common_name": "Yellow-crowned Canary"
+  },
+  "yefcan": {
+    "scientific_name": "Crithagra mozambica",
+    "common_name": "Yellow-fronted Canary"
+  },
+  "yelbis1": {
+    "scientific_name": "Euplectes capensis",
+    "common_name": "Yellow Bishop"
+  },
+  "yenspu1": {
+    "scientific_name": "Pternistis leucoscepus",
+    "common_name": "Yellow-necked Francolin"
+  },
+  "yertin1": {
+    "scientific_name": "Pogoniulus bilineatus",
+    "common_name": "Yellow-rumped Tinkerbird"
+  },
+  "yesbar1": {
+    "scientific_name": "Buccanodon duchaillui",
+    "common_name": "Yellow-spotted Barbet"
+  },
+  "yespet1": {
+    "scientific_name": "Gymnoris pyrgita",
+    "common_name": "Yellow-spotted Bush Sparrow"
+  },
+  "yetgre1": {
+    "scientific_name": "Atimastillas flavicollis",
+    "common_name": "Yellow-throated Greenbul"
+  },
+  "yewgre1": {
+    "scientific_name": "Eurillas latirostris",
+    "common_name": "Yellow-whiskered Greenbul"
+  }
+}
